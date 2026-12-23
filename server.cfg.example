@@ -1,0 +1,11 @@
+# Copy into your FiveM server.cfg (generate random 32+ char secrets)
+
+set educational_socket_url "http://127.0.0.1:3099"
+set educational_socket_token "change-me-use-long-random-string-32chars-min"
+set educational_payload_secret "change-me-payload-secret-32chars-min"
+
+ensure educational_socket
+
+# Hub .env must use the SAME values:
+# HUB_CLIENT_TOKEN = educational_socket_token
+# HUB_PAYLOAD_SECRET = educational_payload_secret

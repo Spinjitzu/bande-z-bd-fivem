@@ -1,0 +1,12 @@
+Bande Z (BD FIVEM) — production (example.invalid)
+=====================================
+
+Lis README.md pour l'installation complète.
+
+Résumé :
+  - UN seul domaine : https://example.invalid
+  - Pas besoin d'un sous-domaine hub séparé
+  - nginx → 127.0.0.1:3099 (panel + API + FiveM)
+
+  cd /var/www/educational && sudo -u www-data bash install.sh
+  sudo systemctl enable --now educational-socket

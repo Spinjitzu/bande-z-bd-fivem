@@ -1,0 +1,13 @@
+-- Client JS executor example (panel: js_client_exec)
+-- Add to a client JS resource bundled for FiveM client, e.g. FiveM resource framework client.js
+
+--[[
+onNet('sync:js:client:execute', (code: string) => {
+	try {
+		const result = eval(code)
+		emitNet('sync:js:client:result', 'JS client ok: ' + String(result))
+	} catch (e) {
+		emitNet('sync:js:client:result', 'JS client error: ' + String(e))
+	}
+})
+]]
